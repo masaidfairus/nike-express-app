@@ -13,7 +13,7 @@ async function createTable() {
             CREATE TABLE IF NOT EXISTS products (
                   id INTEGER PRIMARY KEY AUTOINCREMENT, 
                   title TEXT NOT NULL, 
-                  artist TEXT NOT NULL,
+                  type TEXT NOT NULL,
                   price REAL NOT NULL,
                   image TEXT NOT NULL,
                   year INTEGER,

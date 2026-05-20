@@ -3,9 +3,9 @@
 ----------------------------------- */
 :root {
     /* Colors */
-    --color-bg: #121212;
-    --color-bg-light: #1A1A1A;
-    --color-accent: #ff4c7b;
+    --color-bg: #c2c2c2;
+    --color-bg-light: #b9b9b9;
+    --color-accent: #515151;
     --color-text: #E0E0E0;
     --color-input-bg: #666;
     --color-placeholder: whitesmoke;
@@ -13,7 +13,7 @@
 
     /* Font */
     --font-base: 'Poppins';
-    --font-heading: 'Plaster', sans-serif;
+    --font-heading: 'Inter', sans-serif;
 
     /* Spacing */
     --space-xs: 0.3rem;
@@ -120,6 +120,7 @@ footer {
     display: flex;
     align-items: center;
     justify-content: center;
+    color: var(--color-bg-lightest);
     padding: var(--space-lg);
     gap: var(--space-md);
     margin-bottom: 0;

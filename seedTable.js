@@ -1,7 +1,7 @@
 import sqlite3 from 'sqlite3'
 import { open } from 'sqlite'
 import path from 'node:path'
-import { vinyl } from './data.js'
+import { shoes } from './data.js'
 
 async function seedTable() {
  
@@ -14,12 +14,12 @@ async function seedTable() {
 
     await db.exec('BEGIN TRANSACTION')
 
-    for (const { title, artist, price, image, year, genre, stock } of vinyl) {
+    for (const { title, type, price, image, year, genre, stock } of shoes) {
 
       await db.run(`
-        INSERT INTO products (title, artist, price, image, year, genre, stock)
+        INSERT INTO products (title, type, price, image, year, genre, stock)
         VALUES (?, ?, ?, ?, ?, ?, ?)`,
-        [title, artist, price, image, year, genre, stock]
+        [title, type, price, image, year, genre, stock]
         )
 
     }

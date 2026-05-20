@@ -23,8 +23,8 @@ function renderProducts(products) {
       <div class="product-card">
         <img src="./images/${album.image}" alt="${album.title}">
         <h2>${album.title}</h2>
-        <h3>${album.artist}</h3>
-        <p>$${album.price}</p>
+        <h3>${album.type}</h3>
+        <p>Rp. ${album.price}</p>
         <button class="add-btn">Add to Cart</button>
         <p class="genre-label">${album.genre}</p>
       </div>

@@ -11,8 +11,8 @@ async function viewAllProducts() {
   try { 
     const products = await db.all('SELECT * FROM products')
     // Neater table display
-    const displayItems = products.map(({ id, title, artist, year, stock }) => {
-      return { id, title, artist, year, stock }
+    const displayItems = products.map(({ id, title, type, year, stock }) => {
+      return { id, title, type, year, stock }
     })
     console.table(displayItems)
   } catch (err) {
