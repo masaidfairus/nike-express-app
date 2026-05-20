@@ -90,7 +90,7 @@ http://localhost:8000
 #### Get All Genres
 
 ```
-GET /api/products/genres
+GET /api/products/shoes-types
 ```
 
 Returns a JSON array of all available music genres.
@@ -98,7 +98,7 @@ Returns a JSON array of all available music genres.
 **Response Example:**
 
 ```json
-["Rock", "Jazz", "Pop", "Classical"]
+["basketball", "football", "lifestyle", "jordan"]
 ```
 
 #### Get All Products
@@ -198,7 +198,7 @@ node test.js
 Or use a tool like [Postman](https://www.postman.com/) or [curl](https://curl.se/) to test endpoints:
 
 ```bash
-curl http://localhost:8000/api/products/genres
+curl http://localhost:8000/api/products/shoes-types
 curl "http://localhost:8000/api/products?genre=Running"
 curl "http://localhost:8000/api/products?search=Air Max"
 ```
@@ -250,7 +250,7 @@ ISC
 
 ## Author
 
-Tom Chant
+Masaid Fairus T.
 
 ---
 

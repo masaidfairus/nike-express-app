@@ -53,7 +53,7 @@ init()
  * Populates the genre dropdown with available genres from the API.
  */
 async function populateGenreSelect() {
-  const res = await fetch('/api/products/genres')
+  const res = await fetch('/api/products/shoes-types')
   const genres = await res.json() // expects an array of genres as strings: ['rock', 'pop', ...]
   const select = document.getElementById('genre-select')
 

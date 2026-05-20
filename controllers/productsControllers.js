@@ -35,7 +35,7 @@ export async function getProducts(req, res) {
 
     } else if (search) {
 
-      query += ' WHERE title LIKE ? OR artist LIKE ? OR genre LIKE ?'
+      query += ' WHERE title LIKE ? OR type LIKE ? OR genre LIKE ?'
       const searchPattern = `%${search}%`
       params.push(searchPattern, searchPattern, searchPattern)
       

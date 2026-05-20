@@ -7,7 +7,7 @@
   "scripts": {
     "start": "node server.js"
   },
-  "author": "Tom Chant",
+  "author": "Masaid Fairus",
   "license": "ISC",
   "dependencies": {
     "express": "^4.21.2",

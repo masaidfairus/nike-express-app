@@ -3,5 +3,5 @@ import { getGenres, getProducts } from '../controllers/productsControllers.js'
 
 export const productsRouter = express.Router()
 
-productsRouter.get('/genres', getGenres)
+productsRouter.get('/shoes-types', getGenres)
 productsRouter.get('/', getProducts)
